@@ -1,6 +1,6 @@
-# TSA Checkpoint Operations — KPI Dashboard
+# TSA Checkpoint Operations: KPI Dashboard
 
-A government operations analytics dashboard tracking passenger throughput, wait times, compliance rates, and staffing efficiency across 30 TSA checkpoints nationwide (2021–2024).
+A government operations analytics dashboard tracking passenger throughput, wait times, compliance rates, and staffing efficiency across 30 TSA checkpoints nationwide (2021-2024).
 
 **Live Demo:** [tsa-kpi-dashboard.streamlit.app](#)
 
@@ -12,20 +12,20 @@ A government operations analytics dashboard tracking passenger throughput, wait 
 
 ## Overview
 
-Built to demonstrate government operations BI reporting — directly modeled on the kind of multi-agency KPI dashboards built for state and federal transportation programs. Covers the full analytics workflow from raw data aggregation through executive-level reporting.
+Built to demonstrate government operations BI reporting, directly modeled on the kind of multi-agency KPI dashboards built for state and federal transportation programs. Covers the full analytics workflow from raw data aggregation through executive-level reporting.
 
 ---
 
 ## Features
 
-- **Executive KPI Cards** — Total passengers screened, avg daily throughput, avg wait time, TSA PreCheck utilization, and compliance rate with year-over-year deltas
-- **Throughput Trend** — Monthly and quarterly toggle with multi-year line chart overlay
-- **US Checkpoint Map** — Bubble map across 30 real TSA checkpoints, sized by volume and colored by wait time
-- **Checkpoint Rankings** — Horizontal bar chart of top 15 checkpoints by passenger volume
-- **Wait Time Distribution** — Donut chart bucketing checkpoints by avg wait band
-- **Regional Performance Table** — Aggregated KPI summary across 5 US regions with sortable columns
-- **Dynamic Filters** — Filter by fiscal year, region, and individual checkpoint
-- **Data Export** — One-click CSV and Excel report download
+- **Executive KPI Cards:** Total passengers screened, avg daily throughput, avg wait time, TSA PreCheck utilization, and compliance rate with year-over-year deltas
+- **Throughput Trend:** Monthly and quarterly toggle with multi-year line chart overlay
+- **US Checkpoint Map:** Bubble map across 30 real TSA checkpoints, sized by volume and colored by wait time
+- **Checkpoint Rankings:** Horizontal bar chart of top 15 checkpoints by passenger volume
+- **Wait Time Distribution:** Donut chart bucketing checkpoints by avg wait band
+- **Regional Performance Table:** Aggregated KPI summary across 5 US regions with sortable columns
+- **Dynamic Filters:** Filter by fiscal year, region, and individual checkpoint
+- **Data Export:** One-click CSV and Excel report download
 
 ---
 
@@ -60,7 +60,7 @@ Operational patterns modeled on publicly available [TSA Checkpoint Travel Number
 ## Run Locally
 
 ```bash
-git clone https://github.com/manasasurya389-cloud/tsa-kpi-dashboard
+git clone https://github.com/manasapuellela/tsa-kpi-dashboard
 cd tsa-kpi-dashboard
 pip install -r requirements.txt
 streamlit run app.py
@@ -84,4 +84,4 @@ tsa-kpi-dashboard/
 
 ---
 
-Built by **Manasa P** | [github.com/manasasurya389-cloud](https://github.com/manasasurya389-cloud)
+Built by **Manasa P** | [github.com/manasapuellela](https://github.com/manasapuellela)
